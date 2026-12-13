@@ -6,6 +6,12 @@ Un clon funcional de Trello construido con **Next.js** y **TypeScript**. Esta ap
 
 El proyecto está diseñado para ser utilizado como una demo online y persiste los datos localmente en el navegador.
 
+## Como abrir
+1. Descargar el proyecto y abrirlo en la terminal
+2. Pegar esto en la terminal para instalar dependencias: ``npm install``
+3. Pegar esto en la terminal: ``npm run dev``
+4. Abrir el proyecto en ``http:localhost:3000``
+
 ## Screenshots
 
 ### Tablero Principal
